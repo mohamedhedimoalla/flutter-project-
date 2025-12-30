@@ -1,0 +1,56 @@
+name: projectflutter_new
+description: A new Flutter project
+publish_to: 'none' # Recommended for private projects
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Localization + charts
+  intl: ^0.20.2
+  fl_chart: ^1.1.1
+
+  # Firebase
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.1.2
+  cloud_firestore: ^6.1.0
+  firebase_storage: ^13.0.4
+
+  # State & Storage
+  provider: ^6.0.5
+  shared_preferences: ^2.1.1
+
+  # Media Pickers
+  image_picker: ^1.2.1
+  file_picker: ^10.3.7
+
+
+  # PDF viewer (latest compatible)
+  pdfx: ^2.6.0
+
+  # HTTP for fetching remote PDFs
+  http: ^1.6.0
+
+  # Permissions (Android/iOS)
+  permission_handler: ^12.0.1
+
+  # Fonts
+  google_fonts: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/pdfs/book1.pdf
+    - assets/pdfs/book2.pdf 
+    - assets/pdfs/book3.pdf
+    
